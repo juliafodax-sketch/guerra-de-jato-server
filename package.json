@@ -1,0 +1,1 @@
+{"description":"Servidor multiplayer do Guerra de Jato (Android e iPhone jogando juntos). Node.js puro, sem dependencias.","engines":{"node":">=18"},"main":"server.js","name":"guerra-de-jato-server","private":true,"scripts":{"start":"node server.js","test":"node test-two-clients.js"},"version":"1.0.0"}

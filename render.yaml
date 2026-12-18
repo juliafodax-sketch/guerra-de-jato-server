@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: guerra-de-jato-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: DATA_FILE
+        value: data.json
